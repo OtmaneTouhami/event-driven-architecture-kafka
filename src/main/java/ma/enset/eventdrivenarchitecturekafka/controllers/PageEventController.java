@@ -25,5 +25,6 @@ public class PageEventController {
                 );
         streamBridge.send(topic, pageEvent);
         return pageEvent;
+        
     }
 }
